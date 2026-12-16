@@ -41,7 +41,7 @@ I'm a Computer Science Engineering student, Software Engineer and Startup Founde
 I enjoy transforming ideas into products, developing full-stack applications, exploring AI integrations and solving complex problems through code.
 
 - 🎓 B.Tech CSE @ VIT Bhopal University (2023–2027)
-- 🚀 Co-Founder & Lead Full-Stack Developer at FLOSSY
+- 🚀 Co-Founder & Lead Full-Stack Developer at FLOSY
 - 💻 Interested in Software Engineering and Full Stack Development
 - ☕ Primary programming language: Java
 - 🧠 Practicing Data Structures & Algorithms
@@ -67,7 +67,7 @@ I enjoy transforming ideas into products, developing full-stack applications, ex
 <tr>
 <td width="50%" valign="top">
 
-### FLOSSY
+### FLOSY
 
 **Co-Founder & Lead Full-Stack Developer**
 
